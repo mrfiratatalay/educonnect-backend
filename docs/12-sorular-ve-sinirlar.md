@@ -1,6 +1,6 @@
 # Sorular ve sınırlar
 
-Bir mülakatta EduConnect hakkında gelebilecek soruları ve kısa cevaplarımı burada topladım. Ardından projenin
+EduConnect hakkında sık sorulan soruları ve kısa cevaplarını burada topladım. Ardından projenin
 bilinen sınırları ve yol haritası geliyor. Cevapların ayrıntısı bağlantı verdiğim dokümanlarda.
 
 ## Olası sorular
@@ -16,8 +16,7 @@ düzeltmesi, bu dokümanlar) ben yaptım.
 
 **Yapay zekâ asistanı kullandın mı?**
 Evet. Kodun önemli bir kısmını yapay zekâyla (Claude Code) birlikte, kendi koyduğum kurallar altında yazdım.
-Mimariyi, kuralları ve her değişikliğin doğruluğunu biz belirledik. Bu dokümanlardaki her sayıyı ve iddiayı koda
-bakarak yazdım. Toplu bir metin düzeltmesinin bir API sözleşmesini nasıl bozduğunu da
+Mimariyi, kuralları ve her değişikliğin doğruluğunu biz belirledik. Toplu bir metin düzeltmesinin bir API sözleşmesini nasıl bozduğunu da
 [Çözdüğüm problemler](11-cozdugum-problemler.md) dokümanında anlattım.
 
 **Neden mikroservis?**

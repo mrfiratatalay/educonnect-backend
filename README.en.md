@@ -150,7 +150,7 @@ examples with real outputs are in [Running and API](docs/en/10-running-and-api.m
 | 09 | [Deployment strategy](docs/en/09-deployment-strategy.md) | Zero-cost hosting, two channels, the demo and its cost |
 | 10 | [Running and API](docs/en/10-running-and-api.md) | Setup, environment variables, curl examples |
 | 11 | [Problems I solved](docs/en/11-problems-i-solved.md) | Twelve short stories |
-| 12 | [FAQ and limits](docs/en/12-faq-and-limits.md) | Interview questions, known limits, roadmap |
+| 12 | [FAQ and limits](docs/en/12-faq-and-limits.md) | FAQ, known limits, roadmap |
 
 ## Project structure
 

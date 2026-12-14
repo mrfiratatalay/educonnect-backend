@@ -46,14 +46,14 @@ yaklaşık 26 saniye bekleyip hata veriyordu:
 {"title":"Invalid Operation","status":400,"detail":"An exception has been raised that is likely due to a transient failure."}
 ```
 
-Bir İK uzmanının ya da mülakatçının bağlantıya tıklayıp bunu görmesi, projenin hiç çalışmadığını düşünmesi demekti.
+Bağlantıya tıklayan birinin bunu görmesi, projenin hiç çalışmadığını düşünmesi demekti.
 Sunucu ve veritabanı için her ay ödeme yapmak ise yeni mezun olarak karşılayamayacağım bir maliyetti.
 
 ## Çözüm: iki kanal
 
 | Kanal | Kim için? | Ne var? |
 |---|---|---|
-| **Canlı demo** | İK uzmanları, ilk kez bakan herkes | Vercel'de, backend'siz; her rolle tek tıkla giriş, örnek verilerle dolu |
+| **Canlı demo** | İlk kez bakan herkes | Vercel'de, backend'siz; her rolle tek tıkla giriş, örnek verilerle dolu |
 | **Gerçek sistem** | Mühendisler | Kod, bu dokümanlar ve tek komutla yerel kurulum (`docker compose up --build`) |
 
 ## Demo nasıl çalışıyor?

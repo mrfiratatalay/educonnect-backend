@@ -1,6 +1,6 @@
 # Çözdüğüm problemler
 
-Bu doküman bir mülakatta "zorlandığın bir problemi anlat" sorusuna hazırlık. Her hikâye git geçmişinden ya da
+Projede karşılaştığımız zor problemler. Her hikâye git geçmişinden ya da
 Kasım 2026'daki yeniden okumadan geliyor; yanına commit'ini ve kodun yerini yazdım. Takım olarak çözdüklerimizi
 "biz", Kasım'da kendi bulduklarımı "ben" diye anlatıyorum.
 

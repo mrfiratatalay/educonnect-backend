@@ -1,7 +1,7 @@
 # Güvenlik
 
 Bu dokümanda kimlik doğrulamayı, yetkiyi, sırları ve hata sözleşmesini anlatıyorum. Sonda bilinen eksikleri bir
-tablo hâlinde topladım; bir mülakatta "sistemin en zayıf noktası ne?" sorusunun cevabı orada.
+tablo hâlinde topladım.
 
 ## Kimlik doğrulama
 

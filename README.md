@@ -28,7 +28,7 @@ sona yeniden okudum. Canlı siteyi tarayıcıda çalışan bir demoya çevirdim,
 indirdim ve dokümanları koddan doğrulayarak yeniden yazdım. Dokümanlarda her kararı problem, çözüm, neden ve bedel
 sırasıyla anlattım.
 
-## Nasıl incelersin?
+## Nasıl incelenir?
 
 | Süre | Ne yapmalı? |
 |---|---|
@@ -148,7 +148,7 @@ NLP servisi varsayılan olarak Hugging Face'teki canlı Space. Arayüzü çalı�
 | 09 | [Yayın stratejisi](docs/09-yayin-stratejisi.md) | Sıfır maliyetli yayın, iki kanal, demo ve bedeli |
 | 10 | [Çalıştırma ve API](docs/10-calistirma-ve-api.md) | Kurulum, ortam değişkenleri, curl örnekleri |
 | 11 | [Çözdüğüm problemler](docs/11-cozdugum-problemler.md) | On iki kısa hikâye |
-| 12 | [Sorular ve sınırlar](docs/12-sorular-ve-sinirlar.md) | Mülakat soruları, bilinen sınırlar, yol haritası |
+| 12 | [Sorular ve sınırlar](docs/12-sorular-ve-sinirlar.md) | Sık sorulanlar, bilinen sınırlar, yol haritası |
 
 ## Proje yapısı
 

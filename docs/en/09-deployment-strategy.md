@@ -46,14 +46,14 @@ about 26 seconds and then failed:
 {"title":"Invalid Operation","status":400,"detail":"An exception has been raised that is likely due to a transient failure."}
 ```
 
-A recruiter or an interviewer clicking the link and seeing this would assume the project never worked. Paying every
+Anyone clicking the link and seeing this would assume the project never worked. Paying every
 month for a server and a database was not something I could afford as a new graduate.
 
 ## The solution: two channels
 
 | Channel | For whom? | What is there? |
 |---|---|---|
-| **Live demo** | Recruiters, anyone taking a first look | On Vercel, no backend; one-click login with every role, full of sample data |
+| **Live demo** | Anyone taking a first look | On Vercel, no backend; one-click login with every role, full of sample data |
 | **Real system** | Engineers | The code, these documents and a one-command local setup (`docker compose up --build`) |
 
 ## How does the demo work?

@@ -9,12 +9,12 @@ Her kararın yanına bedelini de yazdım. Bence bir kararı anlatmanın yarısı
 
 ## Nereden başlamalı?
 
-| Kimsin? | Önerdiğim sıra |
+| Okuyucu | Önerilen sıra |
 |---|---|
-| Projeye ilk kez bakıyorsun, teknik ayrıntı istemiyorsun | [Hikâye](01-hikaye.md) → [Demo turu](02-demo-turu.md) |
-| Yazılımcısın, mimariyi ve kodu merak ediyorsun | [Hikâye](01-hikaye.md) → [Mimari](03-mimari.md) → [Yapay zekâ](07-yapay-zeka.md) → [Çözdüğüm problemler](11-cozdugum-problemler.md) |
-| Mülakattan önce hızlıca tekrar edeceksin | [Çözdüğüm problemler](11-cozdugum-problemler.md) → [Sorular ve sınırlar](12-sorular-ve-sinirlar.md) |
-| Projeyi kendi makinende çalıştıracaksın | [Çalıştırma ve API](10-calistirma-ve-api.md) |
+| İlk kez bakanlar, teknik ayrıntı istemeyenler | [Hikâye](01-hikaye.md) → [Demo turu](02-demo-turu.md) |
+| Mimariyi ve kodu merak eden yazılımcılar | [Hikâye](01-hikaye.md) → [Mimari](03-mimari.md) → [Yapay zekâ](07-yapay-zeka.md) → [Çözdüğüm problemler](11-cozdugum-problemler.md) |
+| Kısa teknik özet | [Çözdüğüm problemler](11-cozdugum-problemler.md) → [Sorular ve sınırlar](12-sorular-ve-sinirlar.md) |
+| Projeyi yerelde çalıştırmak isteyenler | [Çalıştırma ve API](10-calistirma-ve-api.md) |
 
 ## Bütün dokümanlar
 
@@ -31,7 +31,7 @@ Her kararın yanına bedelini de yazdım. Bence bir kararı anlatmanın yarısı
 | 09 | [Yayın stratejisi](09-yayin-stratejisi.md) | Sıfır maliyetli yayın, iki kanal, tarayıcıda çalışan demo ve bedeli |
 | 10 | [Çalıştırma ve API](10-calistirma-ve-api.md) | Tek komutla kurulum, ortam değişkenleri, gerçek çıktılarla curl örnekleri |
 | 11 | [Çözdüğüm problemler](11-cozdugum-problemler.md) | Problem, çözüm ve gerekçe biçiminde on iki kısa hikâye |
-| 12 | [Sorular ve sınırlar](12-sorular-ve-sinirlar.md) | Olası mülakat soruları, bilinen sınırlar ve yol haritası |
+| 12 | [Sorular ve sınırlar](12-sorular-ve-sinirlar.md) | Sık sorulanlar, bilinen sınırlar ve yol haritası |
 
 ## Okurken bilmen gerekenler
 
@@ -41,5 +41,4 @@ Her kararın yanına bedelini de yazdım. Bence bir kararı anlatmanın yarısı
 - Kod İngilizce; arayüz, bilgi tabanı ve bu dokümanlar Türkçe. Backend'in bazı yanıt metinleri Türkçe karaktersiz
   yazılmış ("gonderini begendi" gibi); örneklerde olduğu gibi bıraktım.
 - Dokümanlardaki sayıları koddan saydım: 89 controller uç noktası, 27 tablo, 412 bilgi tabanı kaydı gibi.
-- Bu klasördeki hiçbir doküman 300 satırı geçmiyor.
 - English: [en/README.md](en/README.md)

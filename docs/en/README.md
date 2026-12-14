@@ -10,11 +10,11 @@ you gave up for it.
 
 ## Where to start
 
-| Who are you? | Suggested path |
+| Reader | Suggested path |
 |---|---|
 | First look, no technical detail needed | [Story](01-story.md) → [Demo tour](02-demo-tour.md) |
 | Engineer, curious about the architecture and the code | [Story](01-story.md) → [Architecture](03-architecture.md) → [AI](07-ai.md) → [Problems I solved](11-problems-i-solved.md) |
-| Quick review before an interview | [Problems I solved](11-problems-i-solved.md) → [FAQ and limits](12-faq-and-limits.md) |
+| Short technical summary | [Problems I solved](11-problems-i-solved.md) → [FAQ and limits](12-faq-and-limits.md) |
 | Running the project on your machine | [Running and API](10-running-and-api.md) |
 
 ## All documents
@@ -32,7 +32,7 @@ you gave up for it.
 | 09 | [Deployment strategy](09-deployment-strategy.md) | Zero-cost hosting, two channels, the in-browser demo and its cost |
 | 10 | [Running and API](10-running-and-api.md) | One-command setup, environment variables, curl examples with real output |
 | 11 | [Problems I solved](11-problems-i-solved.md) | Twelve short stories: problem, solution, reasoning |
-| 12 | [FAQ and limits](12-faq-and-limits.md) | Likely interview questions, known limits, roadmap |
+| 12 | [FAQ and limits](12-faq-and-limits.md) | FAQ, known limits, roadmap |
 
 ## Good to know
 
@@ -43,5 +43,4 @@ you gave up for it.
   messages are written without Turkish characters ("gonderini begendi"); I left them as they are in the examples.
 - I counted every number in these documents from the code: 89 controller endpoints, 27 tables, 412 knowledge base
   entries and so on.
-- No document in this folder is longer than 300 lines.
 - Türkçe: [../README.md](../README.md)

@@ -1,6 +1,6 @@
 # Problems I solved
 
-This document prepares for the interview question "tell me about a hard problem you solved". Every story comes from
+The hard problems we ran into on this project. Every story comes from
 the git history or from my reread in November 2026; next to each one I wrote its commit and where the code lives. I
 write "we" for what we solved as a team and "I" for what I found myself in November.
 

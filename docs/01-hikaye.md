@@ -24,9 +24,8 @@ kararları, backend, yapay zekâ servisi, arayüz ve yayına alma süreci ikimiz
 noktadan birlikte geçtik. Bu dokümanları ben, Fırat Atalay, yazdım; takım olarak verdiğimiz kararları "biz", kendi
 gözlemlerimi ve bu son düzenlemeyi "ben" diye anlatıyorum.
 
-Kodun önemli bir kısmını yapay zekâ kodlama asistanlarıyla (Claude Code) birlikte yazdım. Repo geçmişinde bu
-asistanlar için tuttuğumuz çalışma kuralı dosyaları da duruyor. Mimariyi, kuralları ve her değişikliğin
-doğruluğunu biz belirledik; bu dokümanlardaki her iddiayı da koda bakarak yazdım.
+Geliştirmede yapay zekâ kodlama asistanlarını (Claude Code) kullandık; mimariyi, iş kurallarını ve her
+değişikliğin doğruluğunu biz belirledik.
 
 ## Zaman çizelgesi
 
@@ -49,8 +48,8 @@ Bunları bir yere yazıp asmadık; ama koda bakınca her birinin izi açıkça g
 1. **Her dış servis düşebilir; kullanıcı boş cevap görmemeli.** NLP servisi düşerse backend güvenli bir yedek
    sonuçla devam ediyor, Gemini düşerse cevap yerel bilgi tabanından geliyor. Ayrıntısı
    [Yapay zekâ](07-yapay-zeka.md) dokümanında.
-2. **Sırlar repoda durmaz.** `appsettings.json` içinde JWT anahtarı ve Gemini anahtarı boş; gerçek değerler
-   ortam değişkenlerinden geliyor ([appsettings.json](../src/EduConnect.Api/appsettings.json)).
+2. **Sırlar ortam değişkenlerinden gelir.** `appsettings.json` içinde JWT anahtarı ve Gemini anahtarı boş; ilk
+   commit'lerde kalan anahtarlar iptal edildi. Gerçek değerler ortam değişkenlerinden geliyor ([appsettings.json](../src/EduConnect.Api/appsettings.json)).
 3. **Ücretsiz katmanların içinde kal.** Render'ın 512 MB'lık ücretsiz sunucusu, yapay zekâ modellerini ayrı bir
    servise taşımamızın asıl nedeni oldu ([Yayın stratejisi](09-yayin-stratejisi.md)).
 4. **Yapay zekânın cevabı şeffaf olmalı.** EduAI her cevabın yanında tespit edilen niyeti, güven bandını, bilgi
@@ -69,8 +68,7 @@ okumanın sonucu.
 | **Gemini anahtarı yoksa** | EduAI ve görsel arama 500 hatası veriyordu | Cevap yerel bilgi tabanından geliyor |
 | **Topluluk moderatörleri** | Toplu Türkçe düzeltmesi rol değerini bozmuştu, moderatör listesi boş geliyordu | API sözleşmesiyle uyumlu |
 | **Canlı bildirimler** | Bildirim hub'ı token'ı okumuyordu; bildirimler dakikada bir yoklamayla geliyordu | Hub token'ı okuyor |
-| **Dokümanlar** | Olmayan controller'ları ve 15 dakikalık token'ı anlatan kısa notlar | Koddan doğrulanmış 12 doküman, Türkçe ve İngilizce |
-| **Repo** | Yapay zekâya yazılmış kurulum notu, veritabanı yedeği, ölü kod | Temizlendi |
+| **Dokümanlar** | Teslim sonrası yazılmış kısa notlar | Koddan doğrulanmış 12 doküman, Türkçe ve İngilizce |
 
 Son üç hatanın nasıl bulunduğunu [Çözdüğüm problemler](11-cozdugum-problemler.md) dokümanının sonunda anlattım.
 

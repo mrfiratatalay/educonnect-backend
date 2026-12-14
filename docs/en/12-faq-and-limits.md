@@ -1,6 +1,6 @@
 # FAQ and limits
 
-Here I collected the questions an interview might bring up about EduConnect, with my short answers. After them come
+Here are frequently asked questions about EduConnect, with short answers. After them come
 the project's known limits and the roadmap. The details behind each answer are in the linked documents.
 
 ## Likely questions
@@ -16,8 +16,7 @@ fixes, these documents) is mine.
 
 **Did you use an AI assistant?**
 Yes. I wrote a large part of the code together with AI (Claude Code), under rules I set myself. We decided the
-architecture, the rules and whether each change was correct. I wrote every number and claim in these documents by
-checking the code. In [Problems I solved](11-problems-i-solved.md) I also describe how a bulk text fix broke an API
+architecture, the rules and whether each change was correct. In [Problems I solved](11-problems-i-solved.md) I also describe how a bulk text fix broke an API
 contract.
 
 **Why microservices?**
